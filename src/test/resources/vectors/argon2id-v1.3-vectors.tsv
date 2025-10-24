@@ -1,0 +1,16 @@
+# name	passwordSpec	saltSpec	parallelism	memoryKB	iterations	outLen	expectedHex
+Vetor 1	txt:password	txt:somesalt	1	64	2	32	16a1a498734609dd01456da406de9f3d9da93e6c86c300a12fc1465214ce4922
+Vetor 2	txt:password	txt:somesalt	1	256	2	32	9dfeb910e80bad0311fee20f9c0e2b12c17987b4cac90c2ef54d5b3021c68bfe
+Vetor 3	txt:password	txt:somesalt	4	64	2	32	d5ca7eae4ce6e2269a2dd0362ca3927b49dc0d0e8b344cfadb9e9d499fd5409e
+Vetor 4	txt:password	txt:somesalt	2	64	1	32	7ee97262358926f30e4431533d4ab811ab69977948b628b123dc4cf41e9e6f5d
+Vetor 5	txt:password	txt:somesalt	1	1024	3	32	85349f834f99c54540e80cbc12dd35b1e36ddadc754f5f178797a5c4d86b3499
+Vetor 6		txt:somesalt	1	64	2	32	afa6822311a2d66fe5c27f3ccda2840f8ff25cd6e77c98f3d7bc15b8c0463a03
+Vetor 7	txt:password		1	64	2	32	70f5100552e1cd19601a2bbed8206b7330874c9a1cef9be4fa1f8004f1941643
+Vetor 8	txt:differentpassword	txt:diffsalt	1	128	2	32	5c66319b0ee531383a26b2ca08c69f892a9dcdfd3578d16309b96c20133dc029
+Vetor 9	txt:password	txt:somesalt	1	64	4	32	df5bc06fd45eb088842c602a20b9991e9c1fc8bd7e55fec04701d748aae7965c
+Vetor 10	txt:password	txt:somesalt	1	64	2	64	3af1343719195f0aec85c38a855a9b7737bd6037bef7af654a0457ccecec1ed53f5f7a043e2a705432c959819f6ac62d88b570d9f767603c9c0aa39ce339ec1f
+Vetor 11	txt:123456	txt:saltsalt	1	64	3	32	b4a018a38e4bcb48a0dc3199aeeddcc16262b8b3a9617a7b40905a1b9d86a159
+Vetor 12	txt:p@ssw0rd!	txt:randomsalt123	2	256	3	32	f2b57d28f5db1f8e5d0d8e290085be443c04de65bbf56395f03baa64c09bcc65
+Vetor 13	txt:verylongpasswordverylongpassword	txt:short	1	64	2	32	fa00c64bb610ca7aced19bb5b6c7ed67239deec41205f74e281925e648ff3c74
+Vetor 14	txt:a	txt:bbbbbbbbbbbbbbbb	1	64	2	32	4cc75acc31f8dbaa1151a62063a0013b5096811902e5db9612a9140d2357463b
+Vetor 15	txt:Test123!@#	txt:0123456789ABCDEF	4	512	3	32	faef9b89a8c3543b9c92d914b54e1cb64a78bd50482b4e09196462220bc3c904

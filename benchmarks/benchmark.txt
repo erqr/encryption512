@@ -1,0 +1,74 @@
+QZE512 Benchmark
+  CPU freq       : 3.200 GHz
+  Warmup         : 5000 ms
+  Measure        : 10000 ms
+  Force GC       : true
+  Batch size     : 256
+  Lat samples    : 32768
+  Seed           : 0xc0ffee
+
+  Result checksum : 0x000054bc71e71efc
+  Throughput      : 381.596 MB/s (363.918 MiB/s)
+  Avg ns/byte     : 2.621 ns/byte
+  Avg ns/block    : 335.4 ns per 128B block
+  Cycles/byte     : 8.386 (CPU @ 3.200 GHz)
+  Latency per block (ns):
+    min/median/p90/p99/max = 907.0 / 1815.0 / 1954.0 / 1955.0 / 12285.0
+
+XChaCha20 Benchmark
+  CPU freq       : 3.200 GHz
+  Warmup         : 5000 ms
+  Measure        : 10000 ms
+  Force GC       : true
+  Batch size     : 256
+  Lat samples    : 32768
+  Seed           : 0xc0ffee
+
+  Result checksum : 0x00005c1b46760e63
+  Throughput      : 511.480 MB/s (487.785 MiB/s)
+  Avg ns/byte     : 1.955 ns/byte
+  Avg ns/block    : 250.3 ns per 128B block
+  Cycles/byte     : 6.256 (CPU @ 3.200 GHz)
+  Latency per block (ns):
+    min/median/p90/p99/max = 907.0 / 1466.0 / 1467.0 / 1955.0 / 12078.0
+
+-----------------------------------
+Compression: No
+Chunk size: 1.00 MiB
+Cipher: QZE512
+KDF: Argon2id
+Argon2 memory: 500 MiB (512000 KiB)
+Argon2 iterations: 10
+Argon2 parallelism: 4
+Synthetic input size: 4.00 GiB
+
+Time to derive keys with Argon2id: 4.91 s
+
+
+=== Read/Write Statistics ===
+Total size: 4.00 GiB
+Total time: 17.40 s
+Average speed: 235.34 MiB/s
+
+Processed 4.00 GiB in 17.41 s (throughput: 235,30 MiB/s)
+
+-----------------------------------
+Compression: No
+Chunk size: 1.00 MiB
+Cipher: XChaCha20
+KDF: Argon2id
+Argon2 memory: 500 MiB (512000 KiB)
+Argon2 iterations: 10
+Argon2 parallelism: 4
+Synthetic input size: 4.00 GiB
+
+Time to derive keys with Argon2id: 4.91 s
+
+
+=== Read/Write Statistics ===
+Total size: 4.00 GiB
+Total time: 14.61 s
+Average speed: 280.42 MiB/s
+
+Processed 4.00 GiB in 14.61 s (throughput: 280,37 MiB/s)
+
